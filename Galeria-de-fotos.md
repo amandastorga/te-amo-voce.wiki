@@ -64,3 +64,6 @@
 ![vo2](https://github.com/amandastorga/te-amo-voce/assets/172204547/ea7f347f-c793-4433-81fa-46715c25e0f6)
 ![ribeirao](https://github.com/amandastorga/te-amo-voce/assets/172204547/5f335f02-5e00-4f41-803a-297975f1c660)
 
+![unha4](https://github.com/amandastorga/te-amo-voce/assets/172204547/c91e3fbd-7462-4180-b1ce-86c4d71b8d82)
+![Mulher](https://github.com/amandastorga/te-amo-voce/assets/172204547/033c772c-f5b1-4972-91d2-324c83177be4)
+![flor](https://github.com/amandastorga/te-amo-voce/assets/172204547/adbf1866-abba-4576-9b1f-2bdd54fda754)
